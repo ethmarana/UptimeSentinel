@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-14T21:26:56+00:00", "incident_id": "35854fb8-2831-4a11-a877-aab19457ae32", "event": "opened", "error": "[Errno 61] Connection refused", "duration_seconds": null}
+{"timestamp": "2026-12-14T21:27:00+00:00", "incident_id": "35854fb8-2831-4a11-a877-aab19457ae32", "event": "resolved", "error": null, "duration_seconds": 4.014333499944769}
+{"timestamp": "2026-12-14T21:27:10+00:00", "incident_id": "7301c4cd-6a61-4472-9964-09861ac56451", "event": "opened", "error": "[Errno 61] Connection refused", "duration_seconds": null}
+{"timestamp": "2026-12-14T21:27:27+00:00", "incident_id": "7301c4cd-6a61-4472-9964-09861ac56451", "event": "resolved", "error": null, "duration_seconds": 16.04370400006883}

@@ -1,0 +1,21 @@
+{"timestamp": "2026-12-14T21:26:54+00:00", "status": null, "latency": null, "error": "[Errno 61] Connection refused"}
+{"timestamp": "2026-12-14T21:26:56+00:00", "status": null, "latency": null, "error": "[Errno 61] Connection refused"}
+{"timestamp": "2026-12-14T21:26:58+00:00", "status": null, "latency": null, "error": "[Errno 61] Connection refused"}
+{"timestamp": "2026-12-14T21:27:00+00:00", "status": 200, "latency": 3.7449999945238233, "error": null}
+{"timestamp": "2026-12-14T21:27:02+00:00", "status": 200, "latency": 3.716957988217473, "error": null}
+{"timestamp": "2026-12-14T21:27:04+00:00", "status": 200, "latency": 2.162958960980177, "error": null}
+{"timestamp": "2026-12-14T21:27:06+00:00", "status": 200, "latency": 2.1881249267607927, "error": null}
+{"timestamp": "2026-12-14T21:27:08+00:00", "status": null, "latency": null, "error": "[Errno 61] Connection refused"}
+{"timestamp": "2026-12-14T21:27:10+00:00", "status": null, "latency": null, "error": "[Errno 61] Connection refused"}
+{"timestamp": "2026-12-14T21:27:12+00:00", "status": null, "latency": null, "error": "[Errno 61] Connection refused"}
+{"timestamp": "2026-12-14T21:27:14+00:00", "status": null, "latency": null, "error": "[Errno 61] Connection refused"}
+{"timestamp": "2026-12-14T21:27:16+00:00", "status": null, "latency": null, "error": "[Errno 61] Connection refused"}
+{"timestamp": "2026-12-14T21:27:18+00:00", "status": null, "latency": null, "error": "[Errno 61] Connection refused"}
+{"timestamp": "2026-12-14T21:27:20+00:00", "status": null, "latency": null, "error": "[Errno 61] Connection refused"}
+{"timestamp": "2026-12-14T21:27:22+00:00", "status": null, "latency": null, "error": "[Errno 61] Connection refused"}
+{"timestamp": "2026-12-14T21:27:24+00:00", "status": null, "latency": null, "error": "[Errno 61] Connection refused"}
+{"timestamp": "2026-12-14T21:27:26+00:00", "status": 200, "latency": 3.317332942970097, "error": null}
+{"timestamp": "2026-12-14T21:27:29+00:00", "status": 200, "latency": 2.293249941430986, "error": null}
+{"timestamp": "2026-12-14T21:27:31+00:00", "status": null, "latency": null, "error": "Request timed out"}
+{"timestamp": "2026-12-14T21:27:35+00:00", "status": 200, "latency": 2.2495000157505274, "error": null}
+{"timestamp": "2026-12-14T21:27:37+00:00", "status": null, "latency": null, "error": "[Errno 61] Connection refused"}
