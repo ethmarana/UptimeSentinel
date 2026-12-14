@@ -3,9 +3,11 @@ from time import perf_counter, sleep
 from urllib.error import URLError, HTTPError
 from datetime import datetime, timezone
 from uuid import uuid4
+from pathlib import Path
+import subprocess
 import json
 
-#variable instantiation for 
+Path("diagnostics").mkdir(exist_ok=True)
 
 total_checks = 0
 successful_checks = 0
@@ -95,7 +97,7 @@ while True:
 
 
 
-
+#incident opening
 
     if consecutive_failures >= 2 and not incident_open: 
         incident_open = True
@@ -114,6 +116,18 @@ while True:
             incident_file.write(json.dumps(incident_record) + "\n")
 
         print("INCIDENT OPENED")
+
+        try:
+            with open(f"diagnostics/{incident_id}.log", "w", encoding="utf-8") as diagnostic_file: 
+                subprocess.run(
+                    ["bash", "diagnostics.sh"],
+                    stdout=diagnostic_file,
+                    stderr=subprocess.STDOUT,
+                    timeout=5,
+                    check=True
+                )
+        except (subprocess.SubprocessError, OSError) as diagnostic_error:
+            print("Diagnostics failed:", diagnostic_error)
 
     elif record["error"] is None and incident_open:
         outage_seconds = perf_counter() - incident_start
