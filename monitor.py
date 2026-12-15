@@ -7,6 +7,7 @@ from urllib.error import URLError, HTTPError
 from datetime import datetime, timezone
 from uuid import uuid4
 from pathlib import Path
+from http.client import RemoteDisconnected
 import subprocess
 import json
 
@@ -90,14 +91,23 @@ while True:
         }
         print(record)
 
+    #server closes connection without sending HTTP response 
+    except RemoteDisconnected as error:
+        record = {
+            "timestamp": timestamp,
+            "status": None,
+            "latency": None,
+            "error": str(error)
+        }
+        print(record)
 
 
 
 
-    #Python has a problem accessing the server ex: DNS failure, connection refused 
+    #python has a problem accessing the server ex: DNS failure, connection refused 
 
     except URLError as error:
-
+ 
         #hash map to store data values for log files 
 
         record = {
@@ -167,7 +177,7 @@ while True:
             print("Diagnostics failed:", diagnostic_error)
 
 
-    #logic when an incidet is resolved
+    #logic when an incident is resolved
 
     elif record["error"] is None and incident_open:
         outage_seconds = perf_counter() - incident_start
