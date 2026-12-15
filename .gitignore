@@ -1,4 +1,4 @@
 *.jsonl
 *.log
 .DS_Store
-diagnostics/__pycache__/
+diagnostics/__pycache__/.DS_Store
