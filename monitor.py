@@ -208,4 +208,4 @@ while True:
 
     #test requests are sent every ~2 seconds with headroom for latency 
 
-    sleep(2)
+    sleep(0.1)
